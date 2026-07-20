@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1>Hi 👋, I'm Jemish Tarsariya</h1>
+<h1>Hi 👋, I'm YOUR_NAME</h1>
 
 <h3>🚀 Full Stack Developer • AI Enthusiast • Open Source Learner</h3>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Application+Builder;Backend+Developer;Always+Learning+New+Technologies;Open+Source+Contributor" />
+<img src="https://readme-typing-svg.demolab.com/?font=Poppins&size=24&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Application+Builder;Backend+Developer;Always+Learning+New+Technologies;Open+Source+Contributor" />
 
 </div>
 
@@ -115,7 +115,7 @@ Git • GitHub • Docker • Linux • VS Code • Firebase • Vercel
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </p>
 
